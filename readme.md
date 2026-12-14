@@ -33,9 +33,9 @@ Based on AuditScore, we develop **AuditEval**, an automatic evaluation framework
 
 
 
-## 📚 Dataset: AuditScore
+## 📚 Dataset: AuditEval-test
 
-**[Dataset Download Link will be added after acceptance]**
+[https://modelscope.cn/datasets/YuhangJia/AuditEval-testset](https://modelscope.cn/datasets/YuhangJia/AuditEval-testset)
 
 ## 🧠 Model Checkpoints
 
